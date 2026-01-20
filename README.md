@@ -34,3 +34,7 @@ Inactive customers are more likely to churn.	Use targeted digital nudges, remind
 Poor customer experience is a leading cause of churn.	Improve overall customer service, reduce wait times, and enhance the mobile/online banking experience to provide seamless interactions.
 Tracking these KPIs and acting on these insights allows the bank to move from a reactive to a proactive approach to customer retention, improving long-term profitability. 
 
+# Dashboard
+![dash 7](https://github.com/user-attachments/assets/513cb14f-fa0f-41c0-a8bc-b2da3f8d3260)
+
+
